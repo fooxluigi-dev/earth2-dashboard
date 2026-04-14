@@ -1,0 +1,16 @@
+{
+  "id": "7042ea1b-f8d7-4695-a8e5-5e514eb7d066",
+  "username": "CacaoMeraviglia",
+  "description": "Professional Virtual estate dealer",
+  "picture": "https://app-media.earth2.io/thumbnails/7042ea1b-f8d7-4695-a8e5-5e514eb7d066_avatar_c01f341c-1bd1-4256-bcda-6572377d303b.png",
+  "userNetworth": {
+    "networth": 17807.38,
+    "totalTiles": 6940,
+    "spent": 4326.87
+  },
+  "userLandfieldCount": 492,
+  "isKycApproved": true,
+  "is_t1_owner": true,
+  "timezone": "Europe/Rome",
+  "countryCode": "it"
+}
